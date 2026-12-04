@@ -1,12 +1,12 @@
 # Scholarship source review
 
-Checked: 2026-12-03T12:32:12.606Z
+Checked: 2026-12-04T18:59:50.929Z
 
 The nightly system checks only scholarships already in the public list. It may update an existing card when the sponsor page shows one unambiguous future opening, future deadline, rolling status, or same-sponsor redirect. It cannot add, remove, or rename a scholarship. Ambiguous information remains unchanged for staff review.
 
 ## Updated automatically from an official source
 
-None tonight.
+- [nixit $1,000 Scholarship Program](https://nixit.com/) — Updated url. Check result: updated.
 
 ## Needs a person to review the official source
 
@@ -18,7 +18,6 @@ None tonight.
 - [George & Susan Carter Scholarship](https://washingtonwinefoundation.org/scholarships/) — The checker could not isolate this scholarship on the official page. Check result: 202.
 - [Dairy Strong Scholarship](https://www.wadairy.org/dairy-strong-scholarship/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Coca-Cola Scholars Program Scholarship](https://www.coca-colascholarsfoundation.org/apply/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
-- [Washington State Opportunity Scholarship — Career & Technical](https://waopportunityscholarship.org/applicants/career-technical/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [Elks Most Valuable Student Scholarship](https://www.elks.org/scholars/scholarships/mvs.cfm) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [QuestBridge National College Match](https://www.questbridge.org/apply-to-college/programs/national-college-match/apply) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Ewing C. Kelly Scholarship](https://kellyfoundationwashington.org/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
@@ -47,7 +46,6 @@ None tonight.
 - [Sub Pop Loser Scholarship](https://www.subpop.com/news/2026/02/13/sub_pop_loser_scholarship_feb_2026) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Washington State Fair Foundation Blue Ribbon Scholarships](https://www.thefair.com/foundation/scholarships/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [WSU General Scholarship Application](https://financialaid.wsu.edu/getting-started/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
-- [Washington State Opportunity Scholarship — Baccalaureate](https://waopportunityscholarship.org/applicants/baccalaureate/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [YVC Foundation General Scholarship](https://www.yvcc.edu/foundation/scholarships) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [Washington Apple Education Foundation Scholarships](https://waef.org/scholarships) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [Eastern Washington University Scholarship Consideration](https://www.ewu.edu/apply/financial-aid-scholarships-office/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
@@ -95,18 +93,19 @@ None tonight.
 ## Link unavailable or check failed
 
 - [AWC Center for Quality Communities Scholarship — City of Toppenish](https://www.toppenish.gov/city-council/page/awc-center-quality-communities-scholarships-now-accepting-applications) — Official link did not return a working page. Check result: 403.
+- [Washington State Opportunity Scholarship — Career & Technical](https://waopportunityscholarship.org/applicants/career-technical/) — Official link did not return a working page. Check result: 403.
 - [Sea Mar Farmworker Scholarship](https://www.seamar.org/scholarship-farm-worker.html) — Official link did not return a working page. Check result: 404.
 - [McDonald's HACER National Scholarship](https://www.mcdonalds.com/us/en-us/community/hacer/eligibility-and-requirements.html) — Official link did not return a working page. Check result: 403.
 - [NAEHCY Scholarship Fund](https://naehcy.org/scholarships/) — Official link did not return a working page. Check result: 403.
 - [Indian Health Service Scholarships](https://www.ihs.gov/scholarship/apply/) — Official link could not be checked. Check result: error.
 - [American Legion Oratorical Contest](https://walegion.org/scholarships/) — Official link did not return a working page. Check result: 403.
 - [Native Forward Scholars Fund](https://www.nativeforward.org/scholarship-faq/) — Official link did not return a working page. Check result: 403.
+- [Washington State Opportunity Scholarship — Baccalaureate](https://waopportunityscholarship.org/applicants/baccalaureate/) — Official link did not return a working page. Check result: 403.
 - [Leaders Save Lives Scholarship Program](https://www.redcrossblood.org/hosting-a-blood-drive/learn-about-hosting/why-host-a-blood-drive/leaders-save-lives.html) — Official link did not return a working page. Check result: 403.
 - [Northwest Farm Credit Diversity Scholarship](https://www.northwestfcs.com/docs/default-source/community/scholarship-programs/scholarshipsps.pdf?sfvrsn=afbb85e3_1) — Official link did not return a working page. Check result: 404.
 - [Bick First Generation Scholarship](https://bold.org/scholarships/bick-first-generation-scholarship/) — Official link did not return a working page. Check result: 429.
 - [Ella Katherine Harris Memorial Scholarship for Bakers](https://bold.org/scholarships/ella-katherine-harris-memorial-scholarship-for-bakers/) — Official link did not return a working page. Check result: 429.
 - [AvaCare Medical Scholarship](https://www.avacaremedical.com/scholarship) — Official link did not return a working page. Check result: 403.
-- [nixit $1,000 Scholarship Program](https://nixit.com/pages/scholarship-program) — Official link did not return a working page. Check result: 404.
 - [American Fire Sprinkler Association Scholarship Program](https://www.afsascholarship.org/high-school-scholarships/) — Official link did not return a working page. Check result: 403.
 - [Gesa Entering Freshman Scholarships](https://www.gesa.com/category/scholarships/) — Official link did not return a working page. Check result: 403.
 - [Gesa High School Credit Union Scholarships](https://www.gesa.com/category/scholarships/) — Official link did not return a working page. Check result: 403.

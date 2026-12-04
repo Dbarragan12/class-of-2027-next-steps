@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-12-03T12:32:12.606Z",
+  "updatedAt": "2026-12-04T18:59:50.929Z",
   "mode": "existing-records-only",
   "recordCount": 102,
-  "changes": [],
-  "reviewCount": 98
+  "changes": [
+    {
+      "name": "nixit $1,000 Scholarship Program",
+      "organization": "nixit",
+      "source": "https://nixit.com/",
+      "checkedAt": "2026-12-04",
+      "fields": [
+        {
+          "field": "url",
+          "before": "https://nixit.com/pages/scholarship-program",
+          "after": "https://nixit.com/"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "url",
+          "value": "https://nixit.com/",
+          "why": "The existing official link redirected to this page on the same sponsor domain."
+        }
+      ]
+    }
+  ],
+  "reviewCount": 97
 }
