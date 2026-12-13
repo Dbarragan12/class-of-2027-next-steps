@@ -1,6 +1,6 @@
 # Scholarship source review
 
-Checked: 2026-12-12T03:17:48.061Z
+Checked: 2026-12-13T01:58:04.091Z
 
 The nightly system checks only scholarships already in the public list. It may update an existing card when the sponsor page shows one unambiguous future opening, future deadline, rolling status, or same-sponsor redirect. It cannot add, remove, or rename a scholarship. Ambiguous information remains unchanged for staff review.
 
