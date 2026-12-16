@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:43:41.313Z",
+  "updatedAt": "2026-12-16T19:54:02.975Z",
   "mode": "existing-records-only",
   "checks": [
     {
@@ -96,7 +96,7 @@
       "finalUrl": "https://www.elks.org/scholars/scholarships/mvs.cfm",
       "checkedAt": "2026-12-16",
       "status": 200,
-      "contentHash": "d9fd02350f12cf0540424ab4c9b0154d6d1ea187f13964ab3dc27dbd35075de1",
+      "contentHash": "339468c1e94151c618c629e34b9fd728d6a64b01db2309af49f4bfa6281601dc",
       "automaticFields": []
     },
     {
@@ -259,7 +259,7 @@
       "finalUrl": "https://scholarshipamerica.org/scholarship/burgerking/",
       "checkedAt": "2026-12-16",
       "status": 200,
-      "contentHash": "e11f97092ea89a16da2464f07c9b3fcbf8faa0005cff7918d3f7549aba8c0dc9",
+      "contentHash": "c72b7a08bdb13feffd0f7060ba040affbec851a3864c04ab4ab0e2e04ffaa3bb",
       "automaticFields": []
     },
     {
@@ -381,7 +381,7 @@
       "finalUrl": "https://www.subpop.com/news/2026/02/13/sub_pop_loser_scholarship_feb_2026",
       "checkedAt": "2026-12-16",
       "status": 200,
-      "contentHash": "1d51bc2e422d67e52d9267b177cc217757ab592bb63be1d8ce5172279575c307",
+      "contentHash": "66d5a4251797dd92f3ccdd86d35939b6fe406edea454f572f5cf970312945d3b",
       "automaticFields": []
     },
     {
@@ -525,7 +525,7 @@
       "finalUrl": "https://www.elks.org/scholars/scholarships/Legacy.cfm",
       "checkedAt": "2026-12-16",
       "status": 200,
-      "contentHash": "72589175949ae526091274bb748f2bb59588d33d27f89c8ff529e4a793e9305a",
+      "contentHash": "55820fa2d224c5ff561d6e3c38b6a0f94f9e987e911ae3aa4d1bc453dd634167",
       "automaticFields": []
     },
     {
@@ -585,7 +585,9 @@
       "url": "https://hereford.org/youth/njha/scholarship-opportunities/",
       "finalUrl": "https://hereford.org/youth/njha/scholarship-opportunities/",
       "checkedAt": "2026-12-16",
-      "status": 476
+      "status": 200,
+      "contentHash": "ac49339914bd7a28e9782a3c5327f8716c6f084ad5d0c41ece2cc06cf6df3c6f",
+      "automaticFields": []
     },
     {
       "name": "NAAA Support Scholarship Media Contest",
@@ -808,7 +810,7 @@
       "finalUrl": "https://www.meritresources.org/about-us/h-kelleher-scholarship/",
       "checkedAt": "2026-12-16",
       "status": 200,
-      "contentHash": "40ed03060e0404d94f28d3a118dae0701fd9d72751eebc28a9612055e0e525aa",
+      "contentHash": "4a7c71f2ead1f657daee80078415fb5ee0e33c2f8b4c6aeb2d02e43d84c9ca0a",
       "automaticFields": []
     },
     {
@@ -873,7 +875,7 @@
       "finalUrl": "https://flyingmusicians.org/",
       "checkedAt": "2026-12-16",
       "status": 200,
-      "contentHash": "fd16460d1a48ec06142e6b1d3e266ac7a0495ad32e6515953d49c7ed4b6e087b",
+      "contentHash": "2fd5fb81abf467c56155a91bdc83fb091e2659e77fbc242b792c631bd36cb798",
       "automaticFields": []
     },
     {

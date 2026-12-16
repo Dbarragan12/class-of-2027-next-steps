@@ -1,6 +1,6 @@
 # Scholarship source review
 
-Checked: 2026-12-16T04:43:41.313Z
+Checked: 2026-12-16T19:54:02.975Z
 
 The nightly system checks only scholarships already in the public list. It may update an existing card when the sponsor page shows one unambiguous future opening, future deadline, rolling status, or same-sponsor redirect. It cannot add, remove, or rename a scholarship. Ambiguous information remains unchanged for staff review.
 
@@ -60,11 +60,13 @@ None tonight.
 - [P.E.O. STAR Scholarship](https://www.peointernational.org/educational-support/star-scholarship/eligibility-and-application-process/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Stephen J. Brady Stop Hunger Scholarship](https://www.us.stop-hunger.org/grants/youth-scholarships) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Hagan Scholarship](https://haganscholarships.org/application/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
+- [Elks Legacy Awards](https://www.elks.org/scholars/scholarships/Legacy.cfm) — The official page changed, but no unambiguous current-cycle information was safe to publish automatically. Check result: 200.
 - [NHS Scholarship](https://www.nationalhonorsociety.org/the-nhs-scholarship/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [The Gates Scholarship](https://www.thegatesscholarship.org/scholarship/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [NCWIT Aspirations in Computing High School Award](https://www.aspirations.org/award-programs/aic-high-school-award) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Women in Aviation International Scholarships](https://www.wai.org/scholarships) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Great Clips Scholarship Program](https://jobs.greatclips.com/helping-future-stylists-and-barbers-100000-ways) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
+- [Hereford Youth Foundation of America Fall Scholarships](https://hereford.org/youth/njha/scholarship-opportunities/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [NAAA Support Scholarship Media Contest](https://www.agaviation.org/career/scholarships/support-scholarship-media-contest/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Breakthrough Junior Challenge](https://breakthroughjuniorchallenge.org/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Yakima Federal Award for Academic Excellence](https://www.yakimafed.com/scholarship/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
@@ -102,7 +104,6 @@ None tonight.
 - [American Legion Oratorical Contest](https://walegion.org/scholarships/) — Official link did not return a working page. Check result: 403.
 - [Native Forward Scholars Fund](https://www.nativeforward.org/scholarship-faq/) — Official link did not return a working page. Check result: 403.
 - [Leaders Save Lives Scholarship Program](https://www.redcrossblood.org/hosting-a-blood-drive/learn-about-hosting/why-host-a-blood-drive/leaders-save-lives.html) — Official link did not return a working page. Check result: 403.
-- [Hereford Youth Foundation of America Fall Scholarships](https://hereford.org/youth/njha/scholarship-opportunities/) — Official link did not return a working page. Check result: 476.
 - [Northwest Farm Credit Diversity Scholarship](https://www.northwestfcs.com/docs/default-source/community/scholarship-programs/scholarshipsps.pdf?sfvrsn=afbb85e3_1) — Official link did not return a working page. Check result: 404.
 - [Bick First Generation Scholarship](https://bold.org/scholarships/bick-first-generation-scholarship/) — Official link did not return a working page. Check result: 429.
 - [Ella Katherine Harris Memorial Scholarship for Bakers](https://bold.org/scholarships/ella-katherine-harris-memorial-scholarship-for-bakers/) — Official link did not return a working page. Check result: 429.
