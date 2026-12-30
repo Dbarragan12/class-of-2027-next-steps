@@ -1,7 +1,48 @@
 {
-  "updatedAt": "2026-12-29T17:55:47.228Z",
+  "updatedAt": "2026-12-30T22:32:47.111Z",
   "mode": "existing-records-only",
   "recordCount": 102,
-  "changes": [],
-  "reviewCount": 99
+  "changes": [
+    {
+      "name": "HSF Scholar Program",
+      "organization": "Hispanic Scholarship Fund",
+      "source": "https://www.hsf.net/scholarship/",
+      "checkedAt": "2026-12-30",
+      "fields": [
+        {
+          "field": "deadline",
+          "before": null,
+          "after": "2027-02-15"
+        },
+        {
+          "field": "status",
+          "before": "Expected — last year's information",
+          "after": "Confirmed for 2027"
+        },
+        {
+          "field": "expectedWindow",
+          "before": "Planning estimate based on the 2026 cycle, which ran January 5–February 15. Selection as an HSF Scholar does not guarantee a cash award; confirm the new cycle.",
+          "after": "Confirmed deadline: February 15, 2027."
+        }
+      ],
+      "evidence": [
+        {
+          "field": "deadline",
+          "value": "2027-02-15",
+          "why": "Start Profile Available January 5 2027 Deadline February 15 2027 Finalist Phase March 2027 Selection June 2027 Documents June - October 2027 Awards Fall 2027 HSF SCHOLAR BENEFITS Recognition. Each year, 10,000 e"
+        },
+        {
+          "field": "status",
+          "value": "Confirmed for 2027",
+          "why": "The official source contains an unambiguous current-cycle deadline or rolling status."
+        },
+        {
+          "field": "expectedWindow",
+          "value": "Confirmed deadline: February 15, 2027.",
+          "why": "Summary generated only from the confirmed dates found on the official source."
+        }
+      ]
+    }
+  ],
+  "reviewCount": 97
 }
