@@ -1,12 +1,12 @@
 # Scholarship source review
 
-Checked: 2026-12-30T22:32:47.111Z
+Checked: 2026-12-31T17:51:14.337Z
 
 The nightly system checks only scholarships already in the public list. It may update an existing card when the sponsor page shows one unambiguous future opening, future deadline, rolling status, or same-sponsor redirect. It cannot add, remove, or rename a scholarship. Ambiguous information remains unchanged for staff review.
 
 ## Updated automatically from an official source
 
-- [HSF Scholar Program](https://www.hsf.net/scholarship/) — Updated deadline, status, expectedWindow. Check result: updated.
+None tonight.
 
 ## Needs a person to review the official source
 
