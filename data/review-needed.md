@@ -1,6 +1,6 @@
 # Scholarship source review
 
-Checked: 2027-01-01T18:08:40.186Z
+Checked: 2027-01-02T16:53:08.800Z
 
 The nightly system checks only scholarships already in the public list. It may update an existing card when the sponsor page shows one unambiguous future opening, future deadline, rolling status, or same-sponsor redirect. It cannot add, remove, or rename a scholarship. Ambiguous information remains unchanged for staff review.
 
@@ -26,7 +26,6 @@ None tonight.
 - [LEAP Rise Above Scholarship](https://seamar.org/scholarship-leap1.html) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [Sí Se Puede Scholarship](https://form.jotform.com/261234822100139) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Horatio Alger State Scholarship](https://horatioalger.org/scholarships-and-services/undergraduate-scholarships/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
-- [Washington State Governors' Scholarship for Foster Youth](https://collegesuccessfoundation.org/scholarship/governors-scholarship-for-foster-youth/) — The official page changed, but no unambiguous current-cycle information was safe to publish automatically. Check result: 200.
 - [Truman D. Picard Scholarship](https://www.itcnet.org/about_us/scholarships.html) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [AISES Scholarships for Indigenous Students in STEM](https://aises.org/scholarships/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Microsoft Disability Scholarship](https://www.microsoft.com/en-us/diversity/programs/microsoftdisabilityscholarship.aspx) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
@@ -59,7 +58,6 @@ None tonight.
 - [P.E.O. STAR Scholarship](https://www.peointernational.org/educational-support/star-scholarship/eligibility-and-application-process/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Stephen J. Brady Stop Hunger Scholarship](https://www.us.stop-hunger.org/grants/youth-scholarships) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [Hagan Scholarship](https://haganscholarships.org/application/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
-- [Elks Legacy Awards](https://www.elks.org/scholars/scholarships/Legacy.cfm) — The official page changed, but no unambiguous current-cycle information was safe to publish automatically. Check result: 200.
 - [NHS Scholarship](https://www.nationalhonorsociety.org/the-nhs-scholarship/) — Human-reviewed record: source changes require review before replacing verified details. Check result: 200.
 - [The Gates Scholarship](https://www.thegatesscholarship.org/scholarship/) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
 - [NCWIT Aspirations in Computing High School Award](https://www.aspirations.org/award-programs/aic-high-school-award) — No single future opening, future deadline, or rolling status could be confirmed automatically. Check result: 200.
